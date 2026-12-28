@@ -1,0 +1,6 @@
+{
+  "name": "Tatlı Rüyalar Sütlü Tatlılar",
+  "description": "Gaziantep Şahinbey'de günlük taze sütlü tatlılar, soğuk baklava, patisserie ürünleri, kahve ve özel gün siparişleri için Tatlı Rüyalar Sütlü Tatlılar resmi web sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
